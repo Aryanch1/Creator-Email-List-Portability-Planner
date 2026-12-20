@@ -1,0 +1,17 @@
+# Creator Email List Portability Planner
+
+Author: Aryanmouli Cherupalli
+
+Plans email list portability: clean exports, consent records, and a provider switch without losing subscribers.
+
+## What this skill does
+
+Plans email list portability: clean exports, consent records, and a provider switch without losing subscribers.
+
+## How to use it
+
+Install this skill in your skills library and trigger it by name, or with `/creator-email-list-portability-planner`. Ask `/creator-email-list-portability-planner help` to hear what it does without running it. It works from details you supply and shows its working from those details.
+
+## License
+
+See LICENSE.txt. This skill is sold for the buyer personal use only and may not be redistributed.
